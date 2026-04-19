@@ -619,7 +619,7 @@ tbody td {
 .mt-2  { margin-top: 2rem; }
 .mb-2  { margin-bottom: 2rem; }
 
-/* ================== RWD ================== */
+/* rwd */
 @media (max-width: 768px) {
   .nav-links {
     display: none;
