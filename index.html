@@ -1,0 +1,127 @@
+<!-- Author: Matthew Alexander
+	Web Design - COP 3835 RVC 2861 - Spring 2026 - FIU
+      Date: 4/19/2026
+      Final Project -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matthew Alexander — Welcome</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    body { background-color: #F7F4EF; }
+  </style>
+</head>
+<body>
+
+  <!-- ==========NAVIGATION========== -->
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Matthew Alexander Portfolio</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html"class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-content">
+      <p class="hero-subtitle">Hello, I'm</p>
+      <h1>Matthew Alexander</h1>
+      <p class="hero-description">
+        A passionate computer scientist and cybersecurity student at Florida International University, driven by
+        creativity and a love for computers. Welcome to my corner of the web.
+      </p>
+      <div class="hero-buttons">
+        <a href="portfolio.html" class="btn btn-primary">View My Work</a>
+        <a href="contact.html"  class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.6);">Get In Touch</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section" aria-labelledby="intro-heading">
+    <div class="container">
+      <h2 id="intro-heading" class="section-title">What I'm About</h2>
+
+      <div class="grid-3">
+
+        <div class="card">
+          <!--Image 1 -->
+          <img src="images\computer-science.jpg"  alt="My passion — placeholder" style="height:190px;object-fit:cover;border-radius:0;" />
+          <div class="card-body">
+            <h3>My Passion</h3>
+            <p>Ive always loved working with computers and trying to fix them, as well as developing servers and always improving my craft.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <!--Image 2 -->
+          <img src="images\skills.webp"   alt="My skills — placeholder" style="height:190px;object-fit:cover;border-radius:0;" />
+          <div class="card-body">
+            <h3>My Skills</h3>
+            <p>Im fluent in Windows, Mac, and server unix and linux systems, as well as web and server development.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <!--Image 3 -->
+          <img src="images\goals.webp"    alt="My goals — placeholder" style="height:190px;object-fit:cover;border-radius:0;" />
+          <div class="card-body">
+            <h3>My Goals</h3>
+            <p>My goals are to always get better at my craft and continue to improve being a better computer scientist and cybersecurity expert as well.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== QUICK NAV LINKS========== -->
+  <section class="section" style="background:#2C4A6E; padding:3rem 0;" aria-labelledby="explore-heading">
+    <div class="container text-center">
+      <h2 id="explore-heading" style="color:#fff; margin-bottom:0.5rem;">Explore the Site</h2>
+      <p style="color:rgba(255,255,255,0.7); margin-bottom:2rem;">Everything you need to know about me — all in one place.</p>
+      <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+        <a href="about.html"     class="btn btn-primary">About Me</a>
+        <a href="portfolio.html" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.5);">Portfolio</a>
+        <a href="resume.html"    class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.5);">Résumé</a>
+        <a href="contact.html"   class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.5);">Contact</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Matthew Alexander — All Rights Reserved</p>
+      <!--mailto link-->
+      <p>Questions? <a href="malexander051704@gmail.com">malexander051704@gmail.com</a></p>
+      <p> &nbsp;&nbsp; <a href="#top">↑ Back to Top</a></p>
+    </div>
+  </footer>
+
+  <script>
+    /* Year auto-update */
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    /* Mobile nav toggle, learned this from class examples */
+    const toggle = document.getElementById('navToggle');
+    const links  = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+</body>
+</html>

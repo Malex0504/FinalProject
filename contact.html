@@ -1,0 +1,219 @@
+<!-- Author: Matthew Alexander
+	Web Design - COP 3835 RVC 2861 - Spring 2026 - FIU
+      Date: 4/19/2026
+      Final Project -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Informative title -->
+  <title>Contact — Matthew Alexander</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* Page background */
+    body { background-color: #E9EDF3; }
+  </style>
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Matthew Alexander Portfolio</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE HEADER ========== -->
+  <header class="page-header">
+    <div class="container">
+      <h1>Contact Me</h1>
+      <p>Have a question or opportunity? I'd love to hear from you.</p>
+    </div>
+  </header>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main>
+    <section class="section" aria-labelledby="contact-heading">
+      <div class="container">
+
+        <!-- Back to home -->
+        <a href="index.html" class="back-home">← Back to Home</a>
+
+        <div class="grid-2">
+
+          <!-- ========== CONTACT FORM  ========== -->
+          <div>
+            <h2 id="contact-heading">Send a Message</h2>
+            <p style="color:var(--clr-mid); margin-bottom:2rem;">Fill out the form below and I'll get back to you soon.</p>
+
+            <form class="contact-form" action="#" method="POST" novalidate>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="first-name">First Name</label>
+                  <input
+                    type="text"
+                    id="first-name"
+                    name="first_name"
+                    placeholder="Jane"
+                    required
+                    autocomplete="given-name"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="last-name">Last Name</label>
+                  <input
+                    type="text"
+                    id="last-name"
+                    name="last_name"
+                    placeholder="Doe"
+                    required
+                    autocomplete="family-name"
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="jane@example.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject">
+                  <option value="" disabled selected>Select a topic…</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="opportunity">Job / Internship Opportunity</option>
+                  <option value="collaboration">Collaboration</option>
+                  <option value="feedback">Feedback on My Work</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Write your message here…"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;">
+                Send Message
+              </button>
+
+            </form><!-- /.contact-form -->
+          </div>
+
+          <!-- ========== CONTACT INFO ========== -->
+          <div>
+            <h2>Get In Touch</h2>
+            <p style="color:var(--clr-mid); margin-bottom:2rem;">Prefer to reach me directly? Here are a few ways to connect.</p>
+
+            <div class="contact-info">
+
+              <!--  mailto link -->
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">✉</div>
+                <div class="contact-text">
+                  <strong>Email</strong>
+                  <a href="malexander051704@gmail.com">malexander051704@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">📍</div>
+                <div class="contact-text">
+                  <strong>Location</strong>
+                  <span style="color:var(--clr-mid); font-size:0.95rem;">Miami,Florida</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">🔗</div>
+                <div class="contact-text">
+                  <strong>LinkedIn</strong>
+                  <a href="https://www.linkedin.com/in/matthewdavidalexander/" target="_blank" rel="noopener">www.linkedin.com/in/matthewdavidalexander/</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">💻</div>
+                <div class="contact-text">
+                  <strong>GitHub</strong>
+                  <a href="https://github.com/Malex0504" target="_blank" rel="noopener">https://github.com/Malex0504</a>
+                </div>
+              </div>
+
+            </div><!-- /.contact-info -->
+
+            <!-- Profile image on contact page -->
+            <img
+              src=" images\photoofme.jpg "
+              alt="Matthew Alexander smiling"
+              style="width:100%; max-width:360px; margin-top:2rem; border-radius:8px; box-shadow:0 4px 18px rgba(44,74,110,0.12);"
+            />
+
+          </div>
+
+        </div><!-- /.grid-2 -->
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Matthew Alexander — All Rights Reserved</p>
+      <!--mailto link-->
+      <p>Questions? <a href="malexander051704@gmail.com">malexander051704@gmail.com</a></p>
+      <p> &nbsp;&nbsp; <a href="#top">↑ Back to Top</a></p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    /* Mobile nav */
+    const toggle = document.getElementById('navToggle');
+    const links  = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+
+    /* Simple form feedback */
+    document.querySelector('form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = this.querySelector('button[type="submit"]');
+      btn.textContent = 'Message Sent!';
+      btn.style.background = '#2C4A6E';
+      btn.disabled = true;
+      /* TODO: Replace this with a real form backend (e.g. Formspree, Netlify Forms, PHP mailer) */
+    });
+  </script>
+</body>
+</html>
